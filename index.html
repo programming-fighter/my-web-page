@@ -3,43 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>HTML Power Moves</title>
   </head>
 
   <body>
-    <h1 style="border: 1px solid red;">This is my Heading</h1>
-    <h2>This is my Heading</h2>
-    <h3>This is my Heading</h3>
-    <h4>This is my Heading</h4>
-    <h5>This is my Heading</h5>
-    <h6>This is my Heading</h6>
-    <p>This is my <u>para</u></p>
-    <p>This is my <u>para</u></p>
-    <p>This is my <u>para</u></p>
-    <p>This is my <u>para</u></p>
-    <p>This is my <u>para</u></p>
+    <table
+      border="1"
+      align="center"
+      cellpadding="20"
+      cellspacing="1"
+      width="70%"
+    >
+      <caption>
+        <b>HTML Table</b>
+      </caption>
+      <!-- Row 1: Cell 1 spans two columns -->
+      <tr>
+        <td colspan="2" align="center">Cell 1</td>
+        <td align="center">Cell 2</td>
+        <td align="center">Cell 3</td>
+      </tr>
 
-    <a href="https://programming-fighter.com" target="_blank">Visit Our Website 1</a>
-    <a href="https://programming-fighter.com">Visit Our Website 2</a>
+      <!-- Row 2: Cell 4 is a tall left cell spanning 3 rows -->
+      <tr>
+        <td rowspan="3" align="center">Cell 4</td>
+        <td align="center">Cell 5</td>
+        <td align="center">Cell 6</td>
+        <td align="center">Cell 7</td>
+      </tr>
 
-    <!-- <img src="./picture-2.jpg" alt=""> -->
+      <!-- Row 3: Cell 8 spans the three columns to the right of Cell 4 -->
+      <tr>
+        <td colspan="3" align="center">Cell 8</td>
+      </tr>
 
-    <p style="border: 1px solid red;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum mollitia blanditiis eius officia veritatis nulla voluptate quos, voluptates aliquid impedit.</p>
-
-    <ul type="circle">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JS</li>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JS</li>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JS</li>
-    </ul>
-
-    <br> <br> <br>
-    <hr>
-
+      <!-- Row 4: Cell 9 in first right column, Cell 10 spans the other two -->
+      <tr>
+        <td align="center">Cell 9</td>
+        <td colspan="2" align="center">Cell 10</td>
+      </tr>
+    </table>
   </body>
 </html>
